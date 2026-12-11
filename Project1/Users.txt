@@ -1,0 +1,1 @@
+{"Username":"ma mr","Password":"m123","Accountnumber":1822,"Balance":150010000,"hasLoan":true,"remainingInstallments":24,"remainingLoanAmount":180000000,"transactionHistory":[]}
